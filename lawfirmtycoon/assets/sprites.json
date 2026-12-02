@@ -1,0 +1,1169 @@
+{
+  "style": "hi-bit",
+  "tileSize": 32,
+  "image": "sprites.png",
+  "parts": {
+    "hairStyles": [
+      {
+        "id": "short",
+        "label": "Short crop",
+        "back": false
+      },
+      {
+        "id": "side",
+        "label": "Side part",
+        "back": false
+      },
+      {
+        "id": "buzz",
+        "label": "Buzz cut",
+        "back": false
+      },
+      {
+        "id": "curly",
+        "label": "Curly",
+        "back": true
+      },
+      {
+        "id": "bob",
+        "label": "Bob",
+        "back": true
+      },
+      {
+        "id": "bun",
+        "label": "Bun",
+        "back": false
+      },
+      {
+        "id": "long",
+        "label": "Long",
+        "back": true
+      }
+    ],
+    "hairColours": [
+      {
+        "id": "black",
+        "label": "Black",
+        "hex": "#2c2834"
+      },
+      {
+        "id": "dkbrown",
+        "label": "Dark brown",
+        "hex": "#543828"
+      },
+      {
+        "id": "brown",
+        "label": "Brown",
+        "hex": "#80563a"
+      },
+      {
+        "id": "auburn",
+        "label": "Auburn",
+        "hex": "#b04c32"
+      },
+      {
+        "id": "blonde",
+        "label": "Blonde",
+        "hex": "#ecc460"
+      },
+      {
+        "id": "grey",
+        "label": "Grey",
+        "hex": "#b0b0ba"
+      },
+      {
+        "id": "plum",
+        "label": "Plum",
+        "hex": "#6e3c62"
+      },
+      {
+        "id": "blue",
+        "label": "Blue",
+        "hex": "#466eb4"
+      }
+    ],
+    "skins": [
+      {
+        "id": "light",
+        "label": "Light",
+        "hex": "#fad6b8"
+      },
+      {
+        "id": "tan",
+        "label": "Tan",
+        "hex": "#e8b88e"
+      },
+      {
+        "id": "olive",
+        "label": "Olive",
+        "hex": "#cea070"
+      },
+      {
+        "id": "brown",
+        "label": "Brown",
+        "hex": "#a46c4c"
+      },
+      {
+        "id": "deep",
+        "label": "Deep",
+        "hex": "#704834"
+      }
+    ],
+    "outfits": [
+      {
+        "id": "suit",
+        "label": "Suit & tie"
+      },
+      {
+        "id": "blouse",
+        "label": "Blazer & blouse"
+      },
+      {
+        "id": "pantsuit",
+        "label": "Grey pantsuit"
+      },
+      {
+        "id": "cardigan",
+        "label": "Cardigan"
+      },
+      {
+        "id": "turtleneck",
+        "label": "Turtleneck"
+      }
+    ]
+  },
+  "sprites": {
+    "atty_a_0": {
+      "x": 176,
+      "y": 0,
+      "w": 32,
+      "h": 40
+    },
+    "atty_a_1": {
+      "x": 209,
+      "y": 0,
+      "w": 32,
+      "h": 40
+    },
+    "atty_b_0": {
+      "x": 0,
+      "y": 61,
+      "w": 32,
+      "h": 40
+    },
+    "atty_b_1": {
+      "x": 33,
+      "y": 61,
+      "w": 32,
+      "h": 40
+    },
+    "atty_c_0": {
+      "x": 66,
+      "y": 61,
+      "w": 32,
+      "h": 40
+    },
+    "atty_c_1": {
+      "x": 99,
+      "y": 61,
+      "w": 32,
+      "h": 40
+    },
+    "atty_d_0": {
+      "x": 132,
+      "y": 61,
+      "w": 32,
+      "h": 40
+    },
+    "atty_d_1": {
+      "x": 165,
+      "y": 61,
+      "w": 32,
+      "h": 40
+    },
+    "atty_e_0": {
+      "x": 198,
+      "y": 61,
+      "w": 32,
+      "h": 40
+    },
+    "atty_e_1": {
+      "x": 0,
+      "y": 102,
+      "w": 32,
+      "h": 40
+    },
+    "atty_f_0": {
+      "x": 33,
+      "y": 102,
+      "w": 32,
+      "h": 40
+    },
+    "atty_f_1": {
+      "x": 66,
+      "y": 102,
+      "w": 32,
+      "h": 40
+    },
+    "bookshelf": {
+      "x": 33,
+      "y": 0,
+      "w": 32,
+      "h": 56
+    },
+    "bubble_bang": {
+      "x": 155,
+      "y": 791,
+      "w": 24,
+      "h": 24
+    },
+    "bubble_book": {
+      "x": 180,
+      "y": 791,
+      "w": 24,
+      "h": 24
+    },
+    "bubble_zzz": {
+      "x": 205,
+      "y": 791,
+      "w": 24,
+      "h": 24
+    },
+    "city": {
+      "x": 190,
+      "y": 717,
+      "w": 32,
+      "h": 32
+    },
+    "city_top": {
+      "x": 223,
+      "y": 717,
+      "w": 32,
+      "h": 32
+    },
+    "cloud": {
+      "x": 0,
+      "y": 824,
+      "w": 48,
+      "h": 24
+    },
+    "coffee": {
+      "x": 66,
+      "y": 0,
+      "w": 32,
+      "h": 48
+    },
+    "coin": {
+      "x": 82,
+      "y": 824,
+      "w": 16,
+      "h": 16
+    },
+    "cooler": {
+      "x": 126,
+      "y": 0,
+      "w": 20,
+      "h": 44
+    },
+    "couch": {
+      "x": 0,
+      "y": 758,
+      "w": 56,
+      "h": 32
+    },
+    "cursor": {
+      "x": 223,
+      "y": 849,
+      "w": 16,
+      "h": 10
+    },
+    "desk": {
+      "x": 57,
+      "y": 758,
+      "w": 48,
+      "h": 32
+    },
+    "door": {
+      "x": 0,
+      "y": 0,
+      "w": 32,
+      "h": 60
+    },
+    "floor_carpet": {
+      "x": 106,
+      "y": 758,
+      "w": 32,
+      "h": 32
+    },
+    "floor_marble": {
+      "x": 139,
+      "y": 758,
+      "w": 32,
+      "h": 32
+    },
+    "floor_wood": {
+      "x": 172,
+      "y": 758,
+      "w": 32,
+      "h": 32
+    },
+    "icon_appeal": {
+      "x": 99,
+      "y": 824,
+      "w": 16,
+      "h": 16
+    },
+    "icon_case": {
+      "x": 116,
+      "y": 824,
+      "w": 16,
+      "h": 16
+    },
+    "icon_draft": {
+      "x": 133,
+      "y": 824,
+      "w": 16,
+      "h": 16
+    },
+    "icon_halo": {
+      "x": 150,
+      "y": 824,
+      "w": 16,
+      "h": 16
+    },
+    "icon_horns": {
+      "x": 167,
+      "y": 824,
+      "w": 16,
+      "h": 16
+    },
+    "icon_stamina": {
+      "x": 184,
+      "y": 824,
+      "w": 16,
+      "h": 16
+    },
+    "icon_trial": {
+      "x": 201,
+      "y": 824,
+      "w": 16,
+      "h": 16
+    },
+    "p_body_blouse_0": {
+      "x": 99,
+      "y": 102,
+      "w": 32,
+      "h": 40
+    },
+    "p_body_blouse_1": {
+      "x": 132,
+      "y": 102,
+      "w": 32,
+      "h": 40
+    },
+    "p_body_cardigan_0": {
+      "x": 165,
+      "y": 102,
+      "w": 32,
+      "h": 40
+    },
+    "p_body_cardigan_1": {
+      "x": 198,
+      "y": 102,
+      "w": 32,
+      "h": 40
+    },
+    "p_body_pantsuit_0": {
+      "x": 0,
+      "y": 143,
+      "w": 32,
+      "h": 40
+    },
+    "p_body_pantsuit_1": {
+      "x": 33,
+      "y": 143,
+      "w": 32,
+      "h": 40
+    },
+    "p_body_suit_0": {
+      "x": 66,
+      "y": 143,
+      "w": 32,
+      "h": 40
+    },
+    "p_body_suit_1": {
+      "x": 99,
+      "y": 143,
+      "w": 32,
+      "h": 40
+    },
+    "p_body_turtleneck_0": {
+      "x": 132,
+      "y": 143,
+      "w": 32,
+      "h": 40
+    },
+    "p_body_turtleneck_1": {
+      "x": 165,
+      "y": 143,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bob_auburn": {
+      "x": 198,
+      "y": 143,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bob_black": {
+      "x": 0,
+      "y": 184,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bob_blonde": {
+      "x": 33,
+      "y": 184,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bob_blue": {
+      "x": 66,
+      "y": 184,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bob_brown": {
+      "x": 99,
+      "y": 184,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bob_dkbrown": {
+      "x": 132,
+      "y": 184,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bob_grey": {
+      "x": 165,
+      "y": 184,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bob_plum": {
+      "x": 198,
+      "y": 184,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bun_auburn": {
+      "x": 0,
+      "y": 225,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bun_black": {
+      "x": 33,
+      "y": 225,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bun_blonde": {
+      "x": 66,
+      "y": 225,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bun_blue": {
+      "x": 99,
+      "y": 225,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bun_brown": {
+      "x": 132,
+      "y": 225,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bun_dkbrown": {
+      "x": 165,
+      "y": 225,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bun_grey": {
+      "x": 198,
+      "y": 225,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_bun_plum": {
+      "x": 0,
+      "y": 266,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_buzz_auburn": {
+      "x": 33,
+      "y": 266,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_buzz_black": {
+      "x": 66,
+      "y": 266,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_buzz_blonde": {
+      "x": 99,
+      "y": 266,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_buzz_blue": {
+      "x": 132,
+      "y": 266,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_buzz_brown": {
+      "x": 165,
+      "y": 266,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_buzz_dkbrown": {
+      "x": 198,
+      "y": 266,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_buzz_grey": {
+      "x": 0,
+      "y": 307,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_buzz_plum": {
+      "x": 33,
+      "y": 307,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_curly_auburn": {
+      "x": 66,
+      "y": 307,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_curly_black": {
+      "x": 99,
+      "y": 307,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_curly_blonde": {
+      "x": 132,
+      "y": 307,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_curly_blue": {
+      "x": 165,
+      "y": 307,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_curly_brown": {
+      "x": 198,
+      "y": 307,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_curly_dkbrown": {
+      "x": 0,
+      "y": 348,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_curly_grey": {
+      "x": 33,
+      "y": 348,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_curly_plum": {
+      "x": 66,
+      "y": 348,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_long_auburn": {
+      "x": 99,
+      "y": 348,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_long_black": {
+      "x": 132,
+      "y": 348,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_long_blonde": {
+      "x": 165,
+      "y": 348,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_long_blue": {
+      "x": 198,
+      "y": 348,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_long_brown": {
+      "x": 0,
+      "y": 389,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_long_dkbrown": {
+      "x": 33,
+      "y": 389,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_long_grey": {
+      "x": 66,
+      "y": 389,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_long_plum": {
+      "x": 99,
+      "y": 389,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_short_auburn": {
+      "x": 132,
+      "y": 389,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_short_black": {
+      "x": 165,
+      "y": 389,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_short_blonde": {
+      "x": 198,
+      "y": 389,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_short_blue": {
+      "x": 0,
+      "y": 430,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_short_brown": {
+      "x": 33,
+      "y": 430,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_short_dkbrown": {
+      "x": 66,
+      "y": 430,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_short_grey": {
+      "x": 99,
+      "y": 430,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_short_plum": {
+      "x": 132,
+      "y": 430,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_side_auburn": {
+      "x": 165,
+      "y": 430,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_side_black": {
+      "x": 198,
+      "y": 430,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_side_blonde": {
+      "x": 0,
+      "y": 471,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_side_blue": {
+      "x": 33,
+      "y": 471,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_side_brown": {
+      "x": 66,
+      "y": 471,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_side_dkbrown": {
+      "x": 99,
+      "y": 471,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_side_grey": {
+      "x": 132,
+      "y": 471,
+      "w": 32,
+      "h": 40
+    },
+    "p_hair_side_plum": {
+      "x": 165,
+      "y": 471,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_bob_auburn": {
+      "x": 198,
+      "y": 471,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_bob_black": {
+      "x": 0,
+      "y": 512,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_bob_blonde": {
+      "x": 33,
+      "y": 512,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_bob_blue": {
+      "x": 66,
+      "y": 512,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_bob_brown": {
+      "x": 99,
+      "y": 512,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_bob_dkbrown": {
+      "x": 132,
+      "y": 512,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_bob_grey": {
+      "x": 165,
+      "y": 512,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_bob_plum": {
+      "x": 198,
+      "y": 512,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_curly_auburn": {
+      "x": 0,
+      "y": 553,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_curly_black": {
+      "x": 33,
+      "y": 553,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_curly_blonde": {
+      "x": 66,
+      "y": 553,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_curly_blue": {
+      "x": 99,
+      "y": 553,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_curly_brown": {
+      "x": 132,
+      "y": 553,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_curly_dkbrown": {
+      "x": 165,
+      "y": 553,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_curly_grey": {
+      "x": 198,
+      "y": 553,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_curly_plum": {
+      "x": 0,
+      "y": 594,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_long_auburn": {
+      "x": 33,
+      "y": 594,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_long_black": {
+      "x": 66,
+      "y": 594,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_long_blonde": {
+      "x": 99,
+      "y": 594,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_long_blue": {
+      "x": 132,
+      "y": 594,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_long_brown": {
+      "x": 165,
+      "y": 594,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_long_dkbrown": {
+      "x": 198,
+      "y": 594,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_long_grey": {
+      "x": 0,
+      "y": 635,
+      "w": 32,
+      "h": 40
+    },
+    "p_hairb_long_plum": {
+      "x": 33,
+      "y": 635,
+      "w": 32,
+      "h": 40
+    },
+    "p_hands_brown_0": {
+      "x": 66,
+      "y": 635,
+      "w": 32,
+      "h": 40
+    },
+    "p_hands_brown_1": {
+      "x": 99,
+      "y": 635,
+      "w": 32,
+      "h": 40
+    },
+    "p_hands_deep_0": {
+      "x": 132,
+      "y": 635,
+      "w": 32,
+      "h": 40
+    },
+    "p_hands_deep_1": {
+      "x": 165,
+      "y": 635,
+      "w": 32,
+      "h": 40
+    },
+    "p_hands_light_0": {
+      "x": 198,
+      "y": 635,
+      "w": 32,
+      "h": 40
+    },
+    "p_hands_light_1": {
+      "x": 0,
+      "y": 676,
+      "w": 32,
+      "h": 40
+    },
+    "p_hands_olive_0": {
+      "x": 33,
+      "y": 676,
+      "w": 32,
+      "h": 40
+    },
+    "p_hands_olive_1": {
+      "x": 66,
+      "y": 676,
+      "w": 32,
+      "h": 40
+    },
+    "p_hands_tan_0": {
+      "x": 99,
+      "y": 676,
+      "w": 32,
+      "h": 40
+    },
+    "p_hands_tan_1": {
+      "x": 132,
+      "y": 676,
+      "w": 32,
+      "h": 40
+    },
+    "p_head_brown": {
+      "x": 165,
+      "y": 676,
+      "w": 32,
+      "h": 40
+    },
+    "p_head_deep": {
+      "x": 198,
+      "y": 676,
+      "w": 32,
+      "h": 40
+    },
+    "p_head_light": {
+      "x": 0,
+      "y": 717,
+      "w": 32,
+      "h": 40
+    },
+    "p_head_olive": {
+      "x": 33,
+      "y": 717,
+      "w": 32,
+      "h": 40
+    },
+    "p_head_tan": {
+      "x": 66,
+      "y": 717,
+      "w": 32,
+      "h": 40
+    },
+    "painting": {
+      "x": 49,
+      "y": 824,
+      "w": 32,
+      "h": 24
+    },
+    "plant": {
+      "x": 165,
+      "y": 717,
+      "w": 24,
+      "h": 36
+    },
+    "player_0": {
+      "x": 99,
+      "y": 717,
+      "w": 32,
+      "h": 40
+    },
+    "player_1": {
+      "x": 132,
+      "y": 717,
+      "w": 32,
+      "h": 40
+    },
+    "podium": {
+      "x": 147,
+      "y": 0,
+      "w": 28,
+      "h": 44
+    },
+    "scales": {
+      "x": 218,
+      "y": 824,
+      "w": 16,
+      "h": 16
+    },
+    "server": {
+      "x": 99,
+      "y": 0,
+      "w": 26,
+      "h": 48
+    },
+    "sky": {
+      "x": 205,
+      "y": 758,
+      "w": 32,
+      "h": 32
+    },
+    "star_empty": {
+      "x": 235,
+      "y": 824,
+      "w": 16,
+      "h": 16
+    },
+    "star_full": {
+      "x": 0,
+      "y": 849,
+      "w": 16,
+      "h": 16
+    },
+    "star_half": {
+      "x": 17,
+      "y": 849,
+      "w": 16,
+      "h": 16
+    },
+    "trophy": {
+      "x": 132,
+      "y": 791,
+      "w": 22,
+      "h": 30
+    },
+    "ui_button": {
+      "x": 51,
+      "y": 849,
+      "w": 14,
+      "h": 14
+    },
+    "ui_button_danger": {
+      "x": 66,
+      "y": 849,
+      "w": 14,
+      "h": 14
+    },
+    "ui_button_down": {
+      "x": 81,
+      "y": 849,
+      "w": 14,
+      "h": 14
+    },
+    "ui_button_hover": {
+      "x": 96,
+      "y": 849,
+      "w": 14,
+      "h": 14
+    },
+    "ui_button_off": {
+      "x": 111,
+      "y": 849,
+      "w": 14,
+      "h": 14
+    },
+    "ui_button_on": {
+      "x": 126,
+      "y": 849,
+      "w": 14,
+      "h": 14
+    },
+    "ui_card": {
+      "x": 141,
+      "y": 849,
+      "w": 12,
+      "h": 12
+    },
+    "ui_card_gold": {
+      "x": 154,
+      "y": 849,
+      "w": 12,
+      "h": 12
+    },
+    "ui_card_green": {
+      "x": 167,
+      "y": 849,
+      "w": 12,
+      "h": 12
+    },
+    "ui_card_red": {
+      "x": 180,
+      "y": 849,
+      "w": 12,
+      "h": 12
+    },
+    "ui_input": {
+      "x": 240,
+      "y": 849,
+      "w": 10,
+      "h": 10
+    },
+    "ui_panel": {
+      "x": 34,
+      "y": 849,
+      "w": 16,
+      "h": 16
+    },
+    "ui_tab": {
+      "x": 193,
+      "y": 849,
+      "w": 14,
+      "h": 12
+    },
+    "ui_tab_on": {
+      "x": 208,
+      "y": 849,
+      "w": 14,
+      "h": 12
+    },
+    "ui_track": {
+      "x": 0,
+      "y": 866,
+      "w": 8,
+      "h": 8
+    },
+    "wall": {
+      "x": 0,
+      "y": 791,
+      "w": 32,
+      "h": 32
+    },
+    "wall_base": {
+      "x": 33,
+      "y": 791,
+      "w": 32,
+      "h": 32
+    },
+    "wall_top": {
+      "x": 66,
+      "y": 791,
+      "w": 32,
+      "h": 32
+    },
+    "wall_window": {
+      "x": 99,
+      "y": 791,
+      "w": 32,
+      "h": 32
+    }
+  }
+}

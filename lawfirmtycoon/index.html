@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Law Firm Tycoon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="hud">
+    <div class="firm">
+      <div id="firmName"></div>
+      <div id="date"></div>
+    </div>
+    <div class="stat" id="hudCash">
+      <span id="cashIcon"></span>
+      <div><div id="cash"></div><div id="burn" class="small muted"></div></div>
+    </div>
+    <div class="stat col" id="hudPrestige">
+      <label>Prestige</label>
+      <div id="stars"></div>
+    </div>
+    <div class="stat col" id="hudMorality">
+      <label>Morality <span id="morVal"></span></label>
+      <div class="morality"><span id="morLeft"></span><div class="meter"><div id="morFill"></div></div><span id="morRight"></span></div>
+    </div>
+    <div class="speed">
+      <button data-action="speed" data-speed="0" title="Pause (Space)">❚❚</button>
+      <button data-action="speed" data-speed="1" title="Normal (1)">▶</button>
+      <button data-action="speed" data-speed="2" title="Fast (2)">▶▶</button>
+      <button data-action="speed" data-speed="3" title="Fastest (3)">▶▶▶</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="scene">
+      <canvas id="office"></canvas>
+      <div id="ticker">
+        <div class="feed-head"><label>News feed · last 3 weeks</label></div>
+        <div id="feed"></div>
+      </div>
+      <p class="small muted hint">Click an attorney to inspect them. Space = pause.</p>
+    </section>
+    <aside id="panel">
+      <nav id="tabs">
+        <button data-tab="cases">Cases</button>
+        <button data-tab="staff">Staff</button>
+        <button data-tab="hire">Hire</button>
+        <button data-tab="office">Office</button>
+        <button data-tab="log">Firm</button>
+      </nav>
+      <div id="tabBody"></div>
+    </aside>
+  </main>
+
+  <!-- Title screen (title.js) -->
+  <div id="title" hidden>
+    <canvas id="titleBg"></canvas>
+    <div class="title-card">
+      <div id="titleCast"></div>
+      <h1>Law Firm<br>Tycoon</h1>
+      <div id="titleIcons"></div>
+      <p class="by">developed by idyllyc · <span id="version"></span></p>
+      <div class="menu">
+        <button data-title="new">New Game</button>
+        <button data-title="load">Load Game</button>
+        <p id="saveHint" class="small"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Guided tour overlay (tour.js) -->
+  <div id="tour" hidden></div>
+
+  <div id="modal" hidden></div>
+  <div id="toasts"></div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
